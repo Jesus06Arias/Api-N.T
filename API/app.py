@@ -18,3 +18,10 @@ def add_item():
 if __name__ == "__main__":
     # host=0.0.0.0 permite que el contenedor exponga el servicio
     app.run(host="0.0.0.0", port=8000)
+
+# Construir imagen
+docker build -t api-flask .
+
+# Ejecutar contenedor
+docker run -p 8000:8000 api-flask
+
